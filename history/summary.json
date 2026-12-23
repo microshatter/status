@@ -4,9 +4,9 @@
     "url": "http://fssn-api.fanstudio.tech/",
     "icon": "https://icons.duckduckgo.com/ip3/fssn-api.fanstudio.tech.ico",
     "slug": "fssn",
-    "status": "up",
+    "status": "down",
     "uptime": "99.63%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
@@ -16,7 +16,8 @@
     "timeMonth": 775,
     "timeYear": 1868,
     "dailyMinutesDown": {
-      "2026-11-07": 269
+      "2026-11-07": 269,
+      "2026-12-23": 0
     }
   },
   {
@@ -47,11 +48,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.beecld.com.ico",
     "slug": "whews-backup",
     "status": "up",
-    "uptime": "75.19%",
+    "uptime": "75.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "86.14%",
-    "uptimeYear": "75.19%",
+    "uptimeMonth": "86.51%",
+    "uptimeYear": "75.21%",
     "time": 3387,
     "timeDay": 5397,
     "timeWeek": 5046,
